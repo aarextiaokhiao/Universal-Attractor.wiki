@@ -1,0 +1,1 @@
+Stars is main currency for generators. And that's it.

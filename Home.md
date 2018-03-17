@@ -6,7 +6,7 @@ You can play Universal Attractor in [here](https://aarextiaokhiao.github.io/Univ
 # Contents
 * [Stars](Stars)
 * [Generators](Generators)
-* [Prestige Power](Prestigepower)
-* [Transfer Upgrades](Transferupgs)
-* [Supernova Upgrades](Supernovaupgs)
+* [Prestiges](Prestiges)
+* [Upgrades](Transferupgs)
 * [Challenges](Challenges)
+* [Post-break](Postbreak)
